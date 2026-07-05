@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f5f6f8;
+  color: #1c2430;
+}
+
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+header p {
+  color: #5a6572;
+}
+
+.drop-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 3rem 1rem;
+  border: 2px dashed #9aa7b5;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  text-align: center;
+}
+
+.drop-zone.compact {
+  padding: 1rem;
+  flex-direction: row;
+  gap: 0.75rem;
+}
+
+.drop-zone.dragging,
+.drop-zone:hover {
+  border-color: #2f6fed;
+  background: #eef3fe;
+}
+
+.drop-zone small {
+  color: #5a6572;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.feature-card {
+  padding: 1.25rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.feature-card p {
+  margin: 0;
+  color: #5a6572;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.workspace {
+  margin-top: 1.5rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.page-count {
+  margin-right: auto;
+  color: #5a6572;
+}
+
+.toolbar-label {
+  min-width: 12.5rem;
+  color: #5a6572;
+  font-size: 0.92rem;
+}
+
+button {
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-radius: 8px;
+  background: #2f6fed;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2459c4;
+}
+
+button:disabled {
+  background: #b8c2cf;
+  cursor: default;
+}
+
+.crop-frame {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.crop-frame img {
+  display: block;
+  max-width: 100%;
+}
+
+.page {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.page header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  color: #5a6572;
+}
+
+.page-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.page-actions button {
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+}
+
+.page img {
+  display: block;
+  width: 100%;
+  border: 1px solid #e3e7ec;
+}
+
+.status {
+  color: #5a6572;
+}
+
+.error {
+  color: #c0392b;
+}
