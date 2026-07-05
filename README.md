@@ -11,6 +11,17 @@ Conversor de arquivos 100% client-side: nenhum arquivo sai do navegador e um ref
 
 ## Rodando
 
+### Com Docker (recomendado)
+
+```bash
+docker compose up
+```
+
+Abre em http://localhost:8080. O build roda os testes e gera a versão de
+produção servida por nginx.
+
+### Local (desenvolvimento)
+
 ```bash
 npm install
 npm run dev    # abre em http://localhost:5173
